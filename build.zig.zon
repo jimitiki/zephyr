@@ -31,7 +31,12 @@
     // `zig build --fetch` can be used to fetch all dependencies of a package, recursively.
     // Once all dependencies are fetched, `zig build` no longer requires
     // internet connectivity.
-    .dependencies = .{},
+    .dependencies = .{
+        .raylib_zig = .{
+            .url = "git+https://github.com/raylib-zig/raylib-zig?ref=devel#47766db82f30aece1d72c935edc71bc33d268fd6",
+            .hash = "raylib_zig-6.0.0-KE8REL9kBQBRwC49KhXw7hPBn22d7UjDiOdpMInX0DLE",
+        },
+    },
     .paths = .{
         "build.zig",
         "build.zig.zon",
